@@ -13,9 +13,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es">
-      <body className="min-h-screen bg-gray-50 text-gray-900">
-        <Header />
-        {children}
+      <body className="bg-[#CAD7DE] text-slate-700">
+      <Header />
+      {children}
       </body>
     </html>
   )
