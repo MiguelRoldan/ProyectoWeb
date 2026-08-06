@@ -357,7 +357,7 @@ export default function Home() {
               ">
                 Nos haría mucha ilusión contar con vuestra presencia.
                 Por favor, confirmad vuestra asistencia antes del
-                1 de septiembre de 2026.
+                1 de octubre de 2026.
               </p>
 
             </div>
