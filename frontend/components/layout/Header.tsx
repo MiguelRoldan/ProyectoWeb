@@ -54,7 +54,7 @@ export function Header() {
           >
             <Link href="#ceremonia">Ceremonia</Link>
 
-            <Link href="#banquete">Celebración</Link>
+            <Link href="#banquete">Banquete</Link>
 
             <Link href="#confirmacion">Confirmar</Link>
           </nav>
