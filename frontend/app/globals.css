@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "Monotype Corsiva";
-  src: url("/fonts/MTCORSVA.ttf") format("truetype");
+  src: url("/fonts/MTCORSVA.TTF") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
