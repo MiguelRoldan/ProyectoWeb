@@ -1115,7 +1115,7 @@ export default function HomeContent({
               <p className="text-gray-500 leading-8 max-w-lg mx-auto">
                 Nos haría mucha ilusión contar con
                 vuestra presencia. Por favor, confirmad
-                vuestra asistencia antes del 1 de octubre
+                vuestra asistencia antes del 10 de octubre
                 de 2026.
               </p>
 
